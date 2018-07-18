@@ -1,0 +1,50 @@
+## Command Line Interface
+
+If <b>ewsdocker/debian-openjre</b> is only going to be used as another level in a <b>Java</b> stack and not be accessed directly from the command-line, the container does not need to be installed, as long as the <b>Java</b> stack application follows the <b>ewsdocker/debain</b> setup rules.
+
+#### Installing ewsdocker/debian-openjre  
+
+<ul>  
+
+The following <b>Docker</b> command will install <b>ewsdocker/debain-openjre</b> and make it ready to be executed from the console command-line.  This procedure needs to be performed <i>once</i> for each release of <b>ewsdocker/debian-openjre</b>.
+
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-openjre:/root \
+               --name=debian-openjre-0.1.4 \
+           ewsdocker/debian-openjre-0.1.4 lms-setup  
+
+Following the installation, an application desktop file will be installed, and a link to execute the <b>Docker</b> run statement shown in the next section under either the <i>Other</i> or <i>Programming</i> desktop menu catagories.  
+
+</ul>  
+
+____  
+
+#### Testing the ewsdocker/debian-openjre container  
+
+<ul>  
+
+Once the container has been installed (only needs to be done one time for each release of the container), the following <b>docker</b> command will run the container and start the <b>bash</b> command shell:
+
+    docker run -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/.config/docker/debian-openjre:/root \
+               -v ${HOME}:/user \
+               -it \
+               --rm \
+               --name=debian-openjre-0.1.4 \
+           ewsdocker/debian-openjre:0.1.4 /bin/bash  
+
+</ul>  
+
+____  
+
+#### Persisting Container Modifications
+The changes made to a running container are volatile, to say the least.  They will disappear the next time a **docker rm** is performed on the container, or if the container was created (_docker run_) with the **--rm** option, and it is exited.  
+
+Performing a **docker commit** command on the running container will save the container configuration in a new docker image.  Refer to the [Docker Commit - Commit a container](https://docs.docker.com/engine/reference/commandline/commit/#commit-a-container) example at [Docker Docs](https://docs.docker.com/).
+
+____  
+[Quick Start&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-openjre/wiki/QuickStart)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Docker Tags](https://github.com/ewsdocker/debian-openjre/wiki/DockerTags)  
