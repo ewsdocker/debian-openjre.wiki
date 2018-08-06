@@ -1,6 +1,7 @@
 [Home](https://github.com/ewsdocker/debian-openjre/wiki)  
 ____  
 [Quick Start](https://github.com/ewsdocker/debian-openjre/wiki/QuickStart)  
+[Bleeding-edge Testing](https://github.com/ewsdocker/debian-openjre/wiki/EdgeTesting)  
 [Command Line Interface](https://github.com/ewsdocker/debian-openjre/wiki/CommandLineInterface)  
 [Docker Tags](https://github.com/ewsdocker/debian-openjre/wiki/DockerTags)  
 ____  
