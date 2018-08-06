@@ -4,9 +4,7 @@ ____
 
 **Setting the Command-line Interface**  
 
-To do this,  
-
-  - Download and install the **ewsdocker/debian-openjre** image:
+Download and install the **ewsdocker/debian-openjre** image:  
     
     docker run --rm \
                -v ${HOME}/bin:/userbin \
@@ -17,7 +15,7 @@ To do this,
                --name=debian-openjre-9.5.2 \
            ewsdocker/debian-openjre:9.5.2 lms-setup  
 
-  - If the container is not currently running, start (or restart) the <b>ewsdocker/debian-openjre</b> container  
+If the container is not currently running, start (or restart) the <b>ewsdocker/debian-openjre</b> container  
 
     docker run -d \
                -v /etc/localtime:/etc/localtime:ro \
@@ -26,13 +24,13 @@ To do this,
                --name=debian-openjre-9.5.2 \
            ewsdocker/debian-openjre:9.5.2  
 
-  - From the **Docker host** console (where the container was started), enter the following docker _exec_ command:  
+From the **Docker host** console (where the container was started), enter the following docker _exec_ command:  
 
     docker exec -it debian-openjre-9.5.2 /bin/bash  
 
-  - When the startup has completed, a command prompt (**#**) will be presented.  
-  - The default user is **root**, and the default directory will be **/root** (which may have been re-mapped to a docker **host** folder by the **docker run** command).  
-  - To exit the command-line interface, type **exit** at the command prompt.  
+When the startup has completed, a command prompt (**#**) will be presented.  The default user is **root**, and the default directory will be **/root** (which may have been re-mapped to a docker **host** folder by the **docker run** command).  
+
+To exit the command-line interface, type **exit** at the command prompt.  
 
 ____  
 **Persisting Container Modifications**  
