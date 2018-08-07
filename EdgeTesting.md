@@ -28,7 +28,8 @@ optional step (clean up the **docker images**):
 
 To create and run the container, run **Debian-Openjre 9.5.3** from the _Programming_ category of any desktop menu, or the following should work from the command-line:
 
-    docker run -d \
+    docker run -it \
+               --rm \
                -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/workspace-openjre-9.5.3:/workspace \
                -v ${HOME}/.config/docker/debian-openjre-9.5.3:/root \

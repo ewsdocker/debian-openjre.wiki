@@ -17,7 +17,8 @@ Download and install the **ewsdocker/debian-openjre** image:
 
 If the container is not currently running, start (or restart) the <b>ewsdocker/debian-openjre</b> container  
 
-    docker run -d \
+    docker run -it \
+               --rm \ 
                -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/workspace-openjre-9.5.2:/workspace \
                -v ${HOME}/.config/docker/debian-openjre-9.5.2:/root \
