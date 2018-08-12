@@ -11,23 +11,23 @@ Download and install the **ewsdocker/debian-openjre** image:
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-openjre-9.5.2:/root \
-               --name=debian-openjre-9.5.2 \
-           ewsdocker/debian-openjre:9.5.2 lms-setup  
+               -v ${HOME}/.config/docker/debian-openjre-9.5.3:/root \
+               --name=debian-openjre-9.5.3 \
+           ewsdocker/debian-openjre:9.5.3 lms-setup  
 
 If the container is not currently running, start (or restart) the <b>ewsdocker/debian-openjre</b> container  
 
     docker run -it \
                --rm \ 
                -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/workspace-openjre-9.5.2:/workspace \
-               -v ${HOME}/.config/docker/debian-openjre-9.5.2:/root \
-               --name=debian-openjre-9.5.2 \
-           ewsdocker/debian-openjre:9.5.2  
+               -v ${HOME}/workspace-openjre-9.5.3:/workspace \
+               -v ${HOME}/.config/docker/debian-openjre-9.5.3:/root \
+               --name=debian-openjre-9.5.3 \
+           ewsdocker/debian-openjre:9.5.3  
 
 From the **Docker host** console (where the container was started), enter the following docker _exec_ command:  
 
-    docker exec -it debian-openjre-9.5.2 /bin/bash  
+    docker exec -it debian-openjre-9.5.3 /bin/bash  
 
 When the startup has completed, a command prompt (**#**) will be presented.  The default user is **root**, and the default directory will be **/root** (which may have been re-mapped to a docker **host** folder by the **docker run** command).  
 

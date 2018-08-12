@@ -16,6 +16,11 @@ The following table shows the relationship between the **Docker Version**, **Git
     </tr>
     <tr>
       <th><b>edge</b></th>
+      <th>9.5.4</th>
+      <th>9.5.1</th>
+    </tr>
+    <tr>
+      <th><b>9.5.3</b></th>
       <th>9.5.3</th>
       <th>9.5.1</th>
     </tr>
