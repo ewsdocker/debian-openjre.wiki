@@ -15,6 +15,7 @@ The following scripts will download the selected **ewsdocker/debian-openjre** im
 
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
+____  
 **ewsdocker/debian-openjre:9.5.7**
   
     docker run --rm \
