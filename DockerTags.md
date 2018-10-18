@@ -1,42 +1,85 @@
 ### Docker Tags
 ____
-The following table shows the relationship between the **Docker Version**, **Git Version** name, and **debian-base-gui** version:  
+The following table shows the relationship between the **Docker Version**, **Git Version** name, **debian-base-gui** version, and **OpenJDK JRE** version:  
 
-<table>
+<table border=1>
   <thead>
     <tr>
-      <th>Docker Version</th>
-      <th>Git Version</th>
-      <th>debian-base-gui</th>
+      <th>&nbsp;Docker Version&nbsp;</th>
+      <th>&nbsp;Git Branch&nbsp;</th>
+      <th>&nbsp;Git Version&nbsp;</th>
+      <th>&nbsp;debian-base-gui&nbsp;</th>
+      <th>&nbsp;OpenJDK JRE&nbsp;</th>
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td colspan=3>&nbsp;</td>
-    </tr>
+    <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.4</th>
-      <th>9.5.1</th>
+      <td><center>master</center></td>
+      <td><center>9.5.8</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>JDK-10-JRE</center></td>
     </tr>
     <tr>
-      <th><b>9.5.3</b></th>
-      <th>9.5.3</th>
-      <th>9.5.1</th>
+      <th><b>9.5.7</b></th>
+      <td><center>master</center></td>
+      <td><center>9.5.7</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>JDK-10-JRE</center></td>
     </tr>
     <tr>
-      <th><b>9.5.2</b></th>
-      <th>9.5.2</th>
-      <th>9.5.0</th>
+      <th><b>9.5.6</b></th>
+      <td><center>master</center></td>
+      <td><center>9.5.6</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>JDK-10-JRE</center></td>
+    </tr>
+    <tr><td colspan=5>&nbsp;</td></tr>
+    <tr>
+      <th><b>edge-gtk3</b></th>
+      <td><center>gtk3</center></td>
+      <td><center>9.5.8</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>JDK-10-JRE</center></td>
     </tr>
     <tr>
-      <td colspan=3>&nbsp;</td>
+      <th><b>9.5.7-gtk3</b></th>
+      <td><center>gtk3</center></td>
+      <td><center>9.5.7</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>JDK-10-JRE</center></td>
     </tr>
     <tr>
-      <th><b>0.1.4</b></th>
-      <th>0.1.4</th>
-      <th>3.0.9</th>
+      <th><b>9.5.6-gtk3</b></th>
+      <td><center>gtk3</center></td>
+      <td><center>9.5.6</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>JDK-10-JRE</center></td>
     </tr>
+    <tr><td colspan=5>&nbsp;</td></tr>
+    <tr>
+      <th><b>edge-jre-8</b></th>
+      <td><center>8-jre</center></td>
+      <td><center>9.5.8</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>JDK-8-JRE</center></td>
+    </tr>
+    <tr>
+      <th><b>9.5.7-jre-8</b></th>
+      <td><center>8-jre</center></td>
+      <td><center>9.5.7</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>JDK-8-JRE</center></td>
+    </tr>
+    <tr>
+      <th><b>9.5.6-jre-8</b></th>
+      <td><center>8-jre</center></td>
+      <td><center>9.5.6</center></td>
+      <td><center>9.5.5</center></td>
+      <td><center>JDK-8-JRE</center></td>
+    </tr>
+    <tr><td colspan=5>&nbsp;</td></tr>
   </tbody>
 </table>  
 
