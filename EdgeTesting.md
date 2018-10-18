@@ -93,7 +93,7 @@ The following should work from the command-line to create and run the container:
 
 optional step (clean up the **docker images**):
 
-    docker rmi ewsdocker/debian-openjre:edge  
+    docker rmi ewsdocker/debian-openjre:edge-jre-8  
 
 The following should work from the command-line to create and run the container:
 
