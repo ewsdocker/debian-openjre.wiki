@@ -1,9 +1,8 @@
-### Command-line Interface  
+## Command-line Interface  
+
+### Setting the Command-line Interface  
 
 ____  
-
-#### Setting the Command-line Interface  
-
 **ewsdocker/debian-openjre-9.5.7**  
 
 Download and install the **ewsdocker/debian-openjre** image:  
